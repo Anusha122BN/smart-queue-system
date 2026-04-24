@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Health - AI Queue & Patient Flow</title>
+    <!-- Modern Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <meta name="theme-color" content="#2563eb">
+</head>
+<body>
+    <div id="app">
+        <div class="initial-loader">
+            <div class="spinner"></div>
+            <p>Initializing Health System...</p>
+        </div>
+    </div>
+    
+    <!-- Floating Chatbot Widget -->
+    <div id="chatbot-widget" class="hidden-chat">
+        <div class="chat-header">
+            <span style="display:flex; align-items:center; gap:8px;"><i class="material-icons-round">smart_toy</i> AI Assistant</span>
+            <i class="material-icons-round" style="cursor:pointer;" onclick="toggleChat()">close</i>
+        </div>
+        <div class="chat-body" id="chat-body">
+            <div class="msg bot">Hello! I can help you find hospitals or the fastest doctor today.</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chat-input" placeholder="Ask me something..." onkeypress="handleChatKey(event)">
+            <button onclick="sendChatMessage()"><i class="material-icons-round">send</i></button>
+        </div>
+    </div>
+    
+    <button id="chatbot-toggle" onclick="toggleChat()">
+        <i class="material-icons-round">chat</i>
+    </button>
+    
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
